@@ -1,5 +1,3 @@
-# Authentication Wireframes
-
 ## Pages
 
 - [Login Page](#login-page)
